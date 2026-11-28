@@ -606,20 +606,8 @@
 "intent": "Informational"
 },
 {
-"keyword": "iptv kijken",
-"slug": "iptv-kijken",
-"volume": 140,
-"intent": "Informational"
-},
-{
 "keyword": "iptv codes",
 "slug": "iptv-codes",
-"volume": 140,
-"intent": "Informational"
-},
-{
-"keyword": "iptv app iphone",
-"slug": "iptv-app-iphone",
 "volume": 140,
 "intent": "Informational"
 },
@@ -744,20 +732,8 @@
 "intent": "Navigational"
 },
 {
-"keyword": "apps iptv",
-"slug": "apps-iptv",
-"volume": 110,
-"intent": "Informational"
-},
-{
 "keyword": "iptv nieuws",
 "slug": "iptv-nieuws",
-"volume": 110,
-"intent": "Informational"
-},
-{
-"keyword": "iptv kosten",
-"slug": "iptv-kosten",
 "volume": 110,
 "intent": "Informational"
 },
@@ -766,12 +742,6 @@
 "slug": "aliexpress-iptv-code",
 "volume": 110,
 "intent": "Informational, Navigational"
-},
-{
-"keyword": "iptv en apple tv",
-"slug": "iptv-en-apple-tv",
-"volume": 110,
-"intent": "Informational"
 },
 {
 "keyword": "iptv smarters pro download",
@@ -789,18 +759,6 @@
 "keyword": "ott box",
 "slug": "ott-box",
 "volume": 110,
-"intent": "Informational"
-},
-{
-"keyword": "iptv smart tv",
-"slug": "iptv-smart-tv",
-"volume": 90,
-"intent": "Informational"
-},
-{
-"keyword": "iptv in belgie",
-"slug": "iptv-in-belgie",
-"volume": 90,
 "intent": "Informational"
 },
 {
@@ -830,12 +788,6 @@
 {
 "keyword": "iptv belgie",
 "slug": "iptv-belgie",
-"volume": 90,
-"intent": "Informational"
-},
-{
-"keyword": "iptv stick",
-"slug": "iptv-stick",
 "volume": 90,
 "intent": "Informational"
 },
@@ -870,12 +822,6 @@
 "intent": "Informational"
 },
 {
-"keyword": "lg app iptv",
-"slug": "lg-app-iptv",
-"volume": 90,
-"intent": "Informational"
-},
-{
 "keyword": "smart iptv pro",
 "slug": "smart-iptv-pro",
 "volume": 90,
@@ -890,12 +836,6 @@
 {
 "keyword": "strong iptv",
 "slug": "strong-iptv",
-"volume": 90,
-"intent": "Informational"
-},
-{
-"keyword": "iptv pc",
-"slug": "iptv-pc",
 "volume": 90,
 "intent": "Informational"
 },
@@ -930,12 +870,6 @@
 "intent": "Informational"
 },
 {
-"keyword": "iptv application for windows",
-"slug": "iptv-application-for-windows",
-"volume": 90,
-"intent": "Informational"
-},
-{
 "keyword": "iptv trail",
 "slug": "iptv-trail",
 "volume": 70,
@@ -950,18 +884,6 @@
 {
 "keyword": "beste iptv player android",
 "slug": "beste-iptv-player-android",
-"volume": 70,
-"intent": "Informational"
-},
-{
-"keyword": "iptv on vlc",
-"slug": "iptv-on-vlc",
-"volume": 70,
-"intent": "Informational"
-},
-{
-"keyword": "beste iptv app google tv",
-"slug": "beste-iptv-app-google-tv",
 "volume": 70,
 "intent": "Informational"
 },
@@ -1068,12 +990,6 @@
 "intent": "Informational"
 },
 {
-"keyword": "best iptv apps",
-"slug": "best-iptv-apps",
-"volume": 70,
-"intent": "Informational"
-},
-{
 "keyword": "tivi iptv",
 "slug": "tivi-iptv",
 "volume": 70,
@@ -1164,12 +1080,6 @@
 "intent": "Informational"
 },
 {
-"keyword": "tv iptv android",
-"slug": "tv-iptv-android",
-"volume": 50,
-"intent": "Informational"
-},
-{
 "keyword": "iptv app for lg",
 "slug": "iptv-app-for-lg",
 "volume": 50,
@@ -1208,12 +1118,6 @@
 {
 "keyword": "tivione iptv",
 "slug": "tivione-iptv",
-"volume": 50,
-"intent": "Informational"
-},
-{
-"keyword": "iptv tv providers",
-"slug": "iptv-tv-providers",
 "volume": 50,
 "intent": "Informational"
 },
@@ -1280,12 +1184,6 @@
 {
 "keyword": "iptv stream player android",
 "slug": "iptv-stream-player-android",
-"volume": 50,
-"intent": "Informational"
-},
-{
-"keyword": "iptv cheap",
-"slug": "iptv-cheap",
 "volume": 50,
 "intent": "Informational"
 },
@@ -1510,12 +1408,6 @@
 "slug": "opus-iptv",
 "volume": 40,
 "intent": ""
-},
-{
-"keyword": "app tv iptv",
-"slug": "app-tv-iptv",
-"volume": 40,
-"intent": "Informational"
 },
 {
 "keyword": "iptv firestick 4k max",
@@ -1836,12 +1728,6 @@
 "intent": ""
 },
 {
-"keyword": "goede iptv",
-"slug": "goede-iptv",
-"volume": 30,
-"intent": "Informational"
-},
-{
 "keyword": "vip iptv",
 "slug": "vip-iptv",
 "volume": 30,
@@ -1850,12 +1736,6 @@
 {
 "keyword": "good iptv box",
 "slug": "good-iptv-box",
-"volume": 30,
-"intent": "Informational"
-},
-{
-"keyword": "beste iptv voor nederland",
-"slug": "beste-iptv-voor-nederland",
 "volume": 30,
 "intent": "Informational"
 },
@@ -2076,12 +1956,6 @@
 "intent": ""
 },
 {
-"keyword": "abonnement iptv smart tv",
-"slug": "abonnement-iptv-smart-tv",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "acebird iptv",
 "slug": "acebird-iptv",
 "volume": 20,
@@ -2204,12 +2078,6 @@
 {
 "keyword": "appli iptv lg",
 "slug": "appli-iptv-lg",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "application iptv mac",
-"slug": "application-iptv-mac",
 "volume": 20,
 "intent": ""
 },
@@ -2340,12 +2208,6 @@
 "intent": ""
 },
 {
-"keyword": "best iptv app for nvidia shield",
-"slug": "best-iptv-app-for-nvidia-shield",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "best iptv app for webos",
 "slug": "best-iptv-app-for-webos",
 "volume": 20,
@@ -2372,12 +2234,6 @@
 {
 "keyword": "best iptv app webos",
 "slug": "best-iptv-app-webos",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "best iptv apps for firestick",
-"slug": "best-iptv-apps-for-firestick",
 "volume": 20,
 "intent": ""
 },
@@ -2420,12 +2276,6 @@
 {
 "keyword": "best iptv hosting",
 "slug": "best-iptv-hosting",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "best iptv ios",
-"slug": "best-iptv-ios",
 "volume": 20,
 "intent": ""
 },
@@ -3060,12 +2910,6 @@
 "intent": ""
 },
 {
-"keyword": "fire iptv",
-"slug": "fire-iptv",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "fire tv iptv player",
 "slug": "fire-tv-iptv-player",
 "volume": 20,
@@ -3192,12 +3036,6 @@
 "intent": ""
 },
 {
-"keyword": "google home iptv",
-"slug": "google-home-iptv",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "google play store iptv",
 "slug": "google-play-store-iptv",
 "volume": 20,
@@ -3266,12 +3104,6 @@
 {
 "keyword": "high iptv",
 "slug": "high-iptv",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "hisense tv iptv",
-"slug": "hisense-tv-iptv",
 "volume": 20,
 "intent": ""
 },
@@ -3600,12 +3432,6 @@
 "intent": ""
 },
 {
-"keyword": "iptv android telefoon",
-"slug": "iptv-android-telefoon",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "iptv anime",
 "slug": "iptv-anime",
 "volume": 20,
@@ -3698,12 +3524,6 @@
 {
 "keyword": "iptv app samsung frame",
 "slug": "iptv-app-samsung-frame",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "iptv app sony",
-"slug": "iptv-app-sony",
 "volume": 20,
 "intent": ""
 },
@@ -4338,20 +4158,8 @@
 "intent": ""
 },
 {
-"keyword": "iptv guide",
-"slug": "iptv-guide",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "iptv hardware",
 "slug": "iptv-hardware",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "iptv hd",
-"slug": "iptv-hd",
 "volume": 20,
 "intent": ""
 },
@@ -4434,24 +4242,6 @@
 "intent": ""
 },
 {
-"keyword": "iptv instellen op samsung tv",
-"slug": "iptv-instellen-op-samsung-tv",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "iptv ios chromecast",
-"slug": "iptv-ios-chromecast",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "iptv iphone chromecast",
-"slug": "iptv-iphone-chromecast",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "iptv izleme",
 "slug": "iptv-izleme",
 "volume": 20,
@@ -4490,12 +4280,6 @@
 {
 "keyword": "iptv key",
 "slug": "iptv-key",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "iptv kijken op pc",
-"slug": "iptv-kijken-op-pc",
 "volume": 20,
 "intent": ""
 },
@@ -4578,12 +4362,6 @@
 "intent": ""
 },
 {
-"keyword": "iptv linux app",
-"slug": "iptv-linux-app",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "iptv lion",
 "slug": "iptv-lion",
 "volume": 20,
@@ -4646,12 +4424,6 @@
 {
 "keyword": "iptv mac os x player",
 "slug": "iptv-mac-os-x-player",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "iptv mag",
-"slug": "iptv-mag",
 "volume": 20,
 "intent": ""
 },
@@ -4818,12 +4590,6 @@
 "intent": ""
 },
 {
-"keyword": "iptv nvidia",
-"slug": "iptv-nvidia",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "iptv offers",
 "slug": "iptv-offers",
 "volume": 20,
@@ -4884,12 +4650,6 @@
 "intent": ""
 },
 {
-"keyword": "iptv online kijken",
-"slug": "iptv-online-kijken",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "iptv online stream player",
 "slug": "iptv-online-stream-player",
 "volume": 20,
@@ -4914,32 +4674,14 @@
 "intent": ""
 },
 {
-"keyword": "iptv op laptop installeren",
-"slug": "iptv-op-laptop-installeren",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "iptv op meerdere tv",
 "slug": "iptv-op-meerdere-tv",
 "volume": 20,
 "intent": ""
 },
 {
-"keyword": "iptv op philips tv",
-"slug": "iptv-op-philips-tv",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "iptv op samsung tv",
 "slug": "iptv-op-samsung-tv",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "iptv op tv",
-"slug": "iptv-op-tv",
 "volume": 20,
 "intent": ""
 },
@@ -4988,12 +4730,6 @@
 {
 "keyword": "iptv pc app",
 "slug": "iptv-pc-app",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "iptv pc windows",
-"slug": "iptv-pc-windows",
 "volume": 20,
 "intent": ""
 },
@@ -5900,12 +5636,6 @@
 {
 "keyword": "iptv streamer windows",
 "slug": "iptv-streamer-windows",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "iptv streaming chromecast",
-"slug": "iptv-streaming-chromecast",
 "volume": 20,
 "intent": ""
 },
@@ -7338,12 +7068,6 @@
 "intent": ""
 },
 {
-"keyword": "shield iptv",
-"slug": "shield-iptv",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "shoppy.gg iptv",
 "slug": "shoppy-gg-iptv",
 "volume": 20,
@@ -7508,12 +7232,6 @@
 {
 "keyword": "smart plus iptv",
 "slug": "smart-plus-iptv",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "smart tv iptv app",
-"slug": "smart-tv-iptv-app",
 "volume": 20,
 "intent": ""
 },
@@ -7926,12 +7644,6 @@
 "intent": ""
 },
 {
-"keyword": "uhd iptv",
-"slug": "uhd-iptv",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "uk iptv subscription",
 "slug": "uk-iptv-subscription",
 "volume": 20,
@@ -8016,18 +7728,6 @@
 "intent": ""
 },
 {
-"keyword": "vlc instellen voor iptv",
-"slug": "vlc-instellen-voor-iptv",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "vlc iptv pc",
-"slug": "vlc-iptv-pc",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "vu iptv",
 "slug": "vu-iptv",
 "volume": 20,
@@ -8076,18 +7776,6 @@
 "intent": ""
 },
 {
-"keyword": "watch iptv on apple tv",
-"slug": "watch-iptv-on-apple-tv",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "watch iptv on windows",
-"slug": "watch-iptv-on-windows",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "watch4k iptv reviews",
 "slug": "watch4k-iptv-reviews",
 "volume": 20,
@@ -8114,12 +7802,6 @@
 {
 "keyword": "welke iptv is uit de lucht gehaald",
 "slug": "welke-iptv-is-uit-de-lucht-gehaald",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "welke zenders op iptv",
-"slug": "welke-zenders-op-iptv",
 "volume": 20,
 "intent": ""
 },
@@ -8192,12 +7874,6 @@
 {
 "keyword": "xbox series x iptv",
 "slug": "xbox-series-x-iptv",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "xiaomi iptv stick",
-"slug": "xiaomi-iptv-stick",
 "volume": 20,
 "intent": ""
 },
@@ -8402,12 +8078,6 @@
 {
 "keyword": "aplicativo iptv",
 "slug": "aplicativo-iptv",
-"volume": 10,
-"intent": ""
-},
-{
-"keyword": "app iptv fire stick",
-"slug": "app-iptv-fire-stick",
 "volume": 10,
 "intent": ""
 },
@@ -9152,12 +8822,6 @@
 {
 "keyword": "hoe iptv kijken op tv",
 "slug": "hoe-iptv-kijken-op-tv",
-"volume": 10,
-"intent": ""
-},
-{
-"keyword": "home iptv android",
-"slug": "home-iptv-android",
 "volume": 10,
 "intent": ""
 },
@@ -10752,12 +10416,6 @@
 "intent": ""
 },
 {
-"keyword": "iptv subscription providers",
-"slug": "iptv-subscription-providers",
-"volume": 10,
-"intent": ""
-},
-{
 "keyword": "iptv subscrption",
 "slug": "iptv-subscrption",
 "volume": 10,
@@ -11856,12 +11514,6 @@
 "intent": ""
 },
 {
-"keyword": "sport tv iptv",
-"slug": "sport-tv-iptv",
-"volume": 10,
-"intent": ""
-},
-{
 "keyword": "sportzone iptv",
 "slug": "sportzone-iptv",
 "volume": 10,
@@ -11942,12 +11594,6 @@
 {
 "keyword": "sync iptv review",
 "slug": "sync-iptv-review",
-"volume": 10,
-"intent": ""
-},
-{
-"keyword": "tcl tv iptv",
-"slug": "tcl-tv-iptv",
 "volume": 10,
 "intent": ""
 },
@@ -13572,12 +13218,6 @@
 "intent": ""
 },
 {
-"keyword": "android tv philips iptv",
-"slug": "android-tv-philips-iptv",
-"volume": 0,
-"intent": ""
-},
-{
 "keyword": "androidmanija iptv",
 "slug": "androidmanija-iptv",
 "volume": 0,
@@ -15078,12 +14718,6 @@
 "intent": ""
 },
 {
-"keyword": "best iptv app for firestick 4k",
-"slug": "best-iptv-app-for-firestick-4k",
-"volume": 0,
-"intent": ""
-},
-{
 "keyword": "best iptv app for lg tv 2020",
 "slug": "best-iptv-app-for-lg-tv-2020",
 "volume": 0,
@@ -15804,20 +15438,8 @@
 "intent": ""
 },
 {
-"keyword": "best iptv subscription europe",
-"slug": "best-iptv-subscription-europe",
-"volume": 0,
-"intent": ""
-},
-{
 "keyword": "best iptv subscription in uk",
 "slug": "best-iptv-subscription-in-uk",
-"volume": 0,
-"intent": ""
-},
-{
-"keyword": "best iptv subscription service provider",
-"slug": "best-iptv-subscription-service-provider",
 "volume": 0,
 "intent": ""
 },
@@ -15974,12 +15596,6 @@
 {
 "keyword": "best server x iptv",
 "slug": "best-server-x-iptv",
-"volume": 0,
-"intent": ""
-},
-{
-"keyword": "best smart tv iptv",
-"slug": "best-smart-tv-iptv",
 "volume": 0,
 "intent": ""
 },
@@ -16862,12 +16478,6 @@
 {
 "keyword": "buy iptv nederland",
 "slug": "buy-iptv-nederland",
-"volume": 0,
-"intent": ""
-},
-{
-"keyword": "buy iptv premium",
-"slug": "buy-iptv-premium",
 "volume": 0,
 "intent": ""
 },
@@ -19884,12 +19494,6 @@
 "intent": ""
 },
 {
-"keyword": "dutch iptv app",
-"slug": "dutch-iptv-app",
-"volume": 0,
-"intent": ""
-},
-{
 "keyword": "dutch live iptv link",
 "slug": "dutch-live-iptv-link",
 "volume": 0,
@@ -20378,18 +19982,6 @@
 {
 "keyword": "epg http bit.ly ss-iptv-pt",
 "slug": "epg-http-bit-ly-ss-iptv-pt",
-"volume": 0,
-"intent": ""
-},
-{
-"keyword": "epg in iptv installeren",
-"slug": "epg-in-iptv-installeren",
-"volume": 0,
-"intent": ""
-},
-{
-"keyword": "epg iptv android",
-"slug": "epg-iptv-android",
 "volume": 0,
 "intent": ""
 },
